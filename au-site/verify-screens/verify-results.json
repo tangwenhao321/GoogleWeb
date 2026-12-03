@@ -1,0 +1,63 @@
+{
+  "timestamp": 1796299096,
+  "results": [
+    {
+      "id": "p3-01-everyday-carry",
+      "url": "https://auigetvapeshop.com/iget-bar-pro-10000-australia-24-flavours-everyday-carry/",
+      "copy_ok": true,
+      "title": "IGET BAR PRO Flavours Australia | Everyday Carry",
+      "title_unchanged": true,
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/p3-01-everyday-carry.png"
+    },
+    {
+      "id": "p3-02-eco-turbo",
+      "url": "https://auigetvapeshop.com/iget-one-12000-eco-turbo-modes-australia/",
+      "copy_ok": true,
+      "title": "IGET ONE Regular vs Turbo Australia | Same Stick",
+      "title_unchanged": false,
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/p3-02-eco-turbo.png"
+    },
+    {
+      "id": "p3-03-first-cart",
+      "url": "https://auigetvapeshop.com/iget-one-flavours-first-cart-australia/",
+      "copy_ok": true,
+      "title": "IGET ONE Flavours First Cart Australia Australia | AU IGET Vape S",
+      "title_unchanged": false,
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/p3-03-first-cart.png"
+    },
+    {
+      "id": "p3-04-vs",
+      "url": "https://auigetvapeshop.com/iget-bar-pro-vs-iget-one-australia/",
+      "copy_ok": true,
+      "title": "IGET Bar Pro vs IGET One: Puffs, Screen and Flavours",
+      "title_unchanged": false,
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/p3-04-vs.png"
+    },
+    {
+      "id": "p3-05-shipping",
+      "url": "https://auigetvapeshop.com/shipping/",
+      "copy_ok": true,
+      "title": "Sydney Dispatch Australia | AU IGET Local Stock",
+      "title_unchanged": true,
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/p3-05-shipping.png"
+    },
+    {
+      "id": "p2-a-passion-peach-tea",
+      "url": "https://auigetvapeshop.com/product/iget-bar-pro-10000-puffs-passion-fruit-peach-iced-tea/",
+      "copy_ok": true,
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/p2-a-passion-peach-tea.png"
+    },
+    {
+      "id": "p2-b-kiwi-pineapple",
+      "url": "https://auigetvapeshop.com/product/iget-one-12000-puffs-kiwi-pineapple/",
+      "copy_ok": true,
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/p2-b-kiwi-pineapple.png"
+    },
+    {
+      "id": "p2-c-white-peach-mist",
+      "url": "https://auigetvapeshop.com/product/iget-bar-pro-10000-puffs-strawberry-white-peach-ice-mist/",
+      "copy_ok": true,
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/p2-c-white-peach-mist.png"
+    }
+  ]
+}

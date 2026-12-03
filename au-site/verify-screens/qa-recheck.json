@@ -1,0 +1,50 @@
+{
+  "timestamp": 1796299279,
+  "results": [
+    {
+      "n": "1",
+      "url": "https://auigetvapeshop.com/iget-bar-pro-10000-australia-24-flavours-everyday-carry/",
+      "needle": "everyday-carry wrap bar",
+      "ok": true,
+      "old_backend_speak": false,
+      "quick_answer_text": "Quick answer: IGET Bar Pro is the everyday-carry wrap bar for Australia: no screen, no modes, up to 10,000 puffs, and 23 flavours on this shop. Use this page for pocket size and daily use; open the Bar Pro flavours category when you only need the taste list.",
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/qa-recheck-p3-1.png"
+    },
+    {
+      "n": "2",
+      "url": "https://auigetvapeshop.com/iget-one-12000-eco-turbo-modes-australia/",
+      "needle": "two output modes",
+      "ok": true,
+      "old_backend_speak": false,
+      "quick_answer_text": "Quick answer: IGET One has two output modes on the same sealed pack: Regular for the rated ~12,000 puffs, and Turbo for a stronger draw that uses the tank faster. The curved screen shows battery and e-liquid so you can see what each mode costs. Flavour picking belongs on the IGET One flavours category — this page stays on modes and runtime.",
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/qa-recheck-p3-2.png"
+    },
+    {
+      "n": "3",
+      "url": "https://auigetvapeshop.com/iget-one-flavours-first-cart-australia/",
+      "needle": "short first-cart checklist",
+      "ok": true,
+      "old_backend_speak": false,
+      "quick_answer_text": "Quick answer: For the full IGET One flavours list in Australia, use the live flavours guide and the IGET One category. This page is only a short first-cart checklist: pick one flavour family, open the parent product, confirm the Taste spelling, then checkout. Adults 18+.",
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/qa-recheck-p3-3.png"
+    },
+    {
+      "n": "4",
+      "url": "https://auigetvapeshop.com/iget-bar-pro-vs-iget-one-australia/",
+      "needle": "Choose IGET Bar Pro if you want",
+      "ok": true,
+      "old_backend_speak": false,
+      "quick_answer_text": "Quick answer: Choose IGET Bar Pro if you want a no-screen wrap bar, up to 10,000 puffs, and 23 flavours. Choose IGET One if you want a curved screen, Regular/Turbo modes, up to 12,000 puffs, and 26 flavours. Specs stay on this page; flavour lists live on each category.",
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/qa-recheck-p3-4.png"
+    },
+    {
+      "n": "5",
+      "url": "https://auigetvapeshop.com/shipping/",
+      "needle": "Sydney dispatch",
+      "ok": true,
+      "old_backend_speak": false,
+      "quick_answer_text": "Quick answer: Australia local stock ships from our Sydney dispatch for eligible adult (18+) orders. Delivery time depends on your state and carrier; remote areas can take longer. Shipping cost and options show at checkout before you pay — this page explains coverage and what to expect after you order.",
+      "screenshot": "/opt/cursor/artifacts/p2p3-verify/qa-recheck-p3-5.png"
+    }
+  ]
+}
