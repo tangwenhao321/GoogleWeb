@@ -1,0 +1,59 @@
+{
+  "metrics": {
+    "home": {
+      "title": "AU IGET Vape Shop | Local Stock ONE \u00b7 BAR PRO \u00b7 SWIRL",
+      "h1": "Shop Disposable Vape Flavours in Australia",
+      "ttfb": 216,
+      "fcp": 368,
+      "lcp": null,
+      "lcpUrl": null,
+      "cls": 0,
+      "css": 3,
+      "combined": [
+        "siteground-optimizer-combined-css-92e6c2adb09aca0ad68cafcfda82f7cc.css"
+      ],
+      "transferKB": 226,
+      "phpError": false,
+      "http": 200
+    },
+    "shop": {
+      "title": "Shop All Disposable Vapes Australia | AU IGET Local Stock",
+      "h1": "All products",
+      "ttfb": 1351,
+      "fcp": 2120,
+      "lcp": null,
+      "lcpUrl": null,
+      "cls": 0,
+      "css": 2,
+      "combined": [
+        "siteground-optimizer-combined-css-f1e34a9ab25363f3dd092c9c0a70b211.css"
+      ],
+      "transferKB": 859,
+      "phpError": false,
+      "http": 200
+    },
+    "product": {
+      "title": "Passion Fruit Peach Iced Tea IGET Bar Pro | 10,000 Puffs",
+      "h1": "IGET BAR PRO 10000 Puffs \u2013 Passion fruit peach iced tea",
+      "ttfb": 1259,
+      "fcp": 2220,
+      "lcp": null,
+      "lcpUrl": null,
+      "cls": 0,
+      "css": 3,
+      "combined": [
+        "siteground-optimizer-combined-css-ecef1d754a2928ba4050a1a20689219d.css"
+      ],
+      "transferKB": 750,
+      "phpError": false,
+      "http": 200
+    }
+  },
+  "ux": {
+    "billing": true,
+    "place": true,
+    "payments": 3,
+    "productInCheckout": true,
+    "cartHas": true
+  }
+}

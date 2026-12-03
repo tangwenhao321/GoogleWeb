@@ -1,0 +1,411 @@
+{
+  "sgo_flags": {
+    "optimize_css": 1,
+    "combine_css": 1,
+    "preload_combined_css": 1,
+    "optimize_javascript": 1,
+    "combine_javascript": 0,
+    "optimize_javascript_async": 1,
+    "optimize_html": 1,
+    "optimize_web_fonts": 1,
+    "remove_query_strings": 0,
+    "disable_emojis": 1,
+    "minify_html_exclude_selected_count": 0,
+    "fonts_preload_urls_selected_count": 0,
+    "minify_css_exclude_selected_count": 0,
+    "combine_css_exclude_selected_count": 0,
+    "minify_javascript_exclude_selected_count": 0,
+    "combine_javascript_exclude_selected_count": 33,
+    "async_javascript_exclude_selected_count": 33,
+    "dns_prefetch_urls_selected_count": 0
+  },
+  "metrics": [
+    {
+      "status": "complete",
+      "title": "AU IGET Vape Shop | Local Stock ONE · BAR PRO · SWIRL",
+      "h1": "Shop Disposable Vape Flavours in Australia",
+      "ttfb": 401.20000000298023,
+      "dcl": 5036.300000011921,
+      "load": 5860.4000000059605,
+      "fcp": 1236,
+      "lcp": null,
+      "lcpUrl": null,
+      "cls": 0,
+      "transferKB": 871,
+      "cssCount": 3,
+      "cssSample": [
+        "siteground-optimizer-combined-css-92e6c2adb09aca0ad68cafcfda82f7cc.css",
+        "base-mobile.min.css?ver=6b114ff4f0164",
+        "child-style.min.css?ver=8.2.7"
+      ],
+      "deferCount": 13,
+      "totalScript": 47,
+      "sgAsync": 0,
+      "wpStrategy": 6,
+      "imgs": [
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "eager",
+          "fetchpriority": "high",
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "ALIBARBAR-LTD-9000-main-300x300.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 300
+        },
+        {
+          "src": "SWIX-9000-main-300x300.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 300
+        },
+        {
+          "src": "TOMORO-MAX-15000-featured.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 800
+        },
+        {
+          "src": "ALIBARBAR-TEQ-12000-main-300x300.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 300
+        }
+      ],
+      "label": "home-4g",
+      "url": "https://auigetvapeshop.com/"
+    },
+    {
+      "status": "complete",
+      "title": "Page Not Found - AU IGET Vape Shop",
+      "h1": "This is somewhat embarrassing, isn’t it?",
+      "ttfb": 1077.2999999970198,
+      "dcl": 2158.2999999970198,
+      "load": 2163.8999999910593,
+      "fcp": 1928,
+      "lcp": null,
+      "lcpUrl": null,
+      "cls": 0,
+      "transferKB": 98,
+      "cssCount": 2,
+      "cssSample": [
+        "siteground-optimizer-combined-css-8dbd9fc433e735ef8d5fd246061df0c7.css",
+        "child-style.min.css?ver=8.2.7"
+      ],
+      "deferCount": 10,
+      "totalScript": 36,
+      "sgAsync": 0,
+      "wpStrategy": 5,
+      "imgs": [
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "eager",
+          "fetchpriority": "high",
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-footer-logo-white.svg",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 220
+        }
+      ],
+      "label": "category-4g",
+      "url": "https://auigetvapeshop.com/product-category/iget-bar/"
+    },
+    {
+      "status": "complete",
+      "title": "Passion Fruit Peach Iced Tea IGET Bar Pro | 10,000 Puffs",
+      "h1": "IGET BAR PRO 10000 Puffs – Passion fruit peach iced tea",
+      "ttfb": 414.40000000596046,
+      "dcl": 2174.0999999940395,
+      "load": 4604.5999999940395,
+      "fcp": 1364,
+      "lcp": null,
+      "lcpUrl": null,
+      "cls": 0,
+      "transferKB": 771,
+      "cssCount": 3,
+      "cssSample": [
+        "siteground-optimizer-combined-css-ecef1d754a2928ba4050a1a20689219d.css",
+        "base-mobile.min.css?ver=6b114ff4f0164",
+        "child-style.min.css?ver=8.2.7"
+      ],
+      "deferCount": 20,
+      "totalScript": 61,
+      "sgAsync": 0,
+      "wpStrategy": 8,
+      "imgs": [
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "eager",
+          "fetchpriority": "high",
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "IGET-BAR-PRO-10000-passion-fruit-peach-iced-tea-600x600.webp",
+          "loading": "eager",
+          "fetchpriority": "high",
+          "complete": true,
+          "w": 390
+        },
+        {
+          "src": "IGET-BAR-PRO-10000-passion-fruit-peach-iced-tea.webp",
+          "loading": "auto",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 800
+        },
+        {
+          "src": "IGET-BAR-PRO-10000-raspberry-cherry-blackberry-600x600.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": false,
+          "w": 0
+        },
+        {
+          "src": "IGET-BAR-PRO-10000-blueberry-raspberry-bubble-gum-skyblue-600x600.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": false,
+          "w": 0
+        }
+      ],
+      "label": "product-4g",
+      "url": "https://auigetvapeshop.com/product/iget-bar-pro-10000-puffs-passion-fruit-peach-iced-tea/"
+    },
+    {
+      "status": "complete",
+      "title": "AU IGET Vape Shop | Local Stock ONE · BAR PRO · SWIRL",
+      "h1": "Shop Disposable Vape Flavours in Australia",
+      "ttfb": 415.59999999403954,
+      "dcl": 531.3999999910593,
+      "load": 540.3999999910593,
+      "fcp": 532,
+      "lcp": null,
+      "lcpUrl": null,
+      "cls": 0,
+      "transferKB": 0,
+      "cssCount": 3,
+      "cssSample": [
+        "siteground-optimizer-combined-css-92e6c2adb09aca0ad68cafcfda82f7cc.css",
+        "base-mobile.min.css?ver=6b114ff4f0164",
+        "child-style.min.css?ver=8.2.7"
+      ],
+      "deferCount": 13,
+      "totalScript": 47,
+      "sgAsync": 0,
+      "wpStrategy": 6,
+      "imgs": [
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "eager",
+          "fetchpriority": "high",
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "auiget-logo-04-header-compact.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 1536
+        },
+        {
+          "src": "ALIBARBAR-LTD-9000-main-300x300.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 300
+        },
+        {
+          "src": "SWIX-9000-main-300x300.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 300
+        },
+        {
+          "src": "TOMORO-MAX-15000-featured.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 800
+        },
+        {
+          "src": "ALIBARBAR-TEQ-12000-main-300x300.webp",
+          "loading": "lazy",
+          "fetchpriority": null,
+          "complete": true,
+          "w": 300
+        }
+      ],
+      "label": "home-fast",
+      "url": "https://auigetvapeshop.com/"
+    }
+  ],
+  "sidecart": {
+    "open": true,
+    "text": "Shopping cart\nClose\nAustralia shipping: flat ~A$19.9 for eligible AUS-class orders (confirm the live checkout total). Local warehouse stock · Adults 18+ only. Shipping policy\nShow\n×\nIGET BAR PRO 10000 Puffs - Passion fruit peach iced tea\n1 × $44.90\n\n",
+    "count": "1 item"
+  },
+  "cart": {
+    "hasProduct": true,
+    "checkoutVisible": true,
+    "bodyHead": "Adults only. Products may contain nicotine. Keep away from children & pets.\n1\nAustralia shipping: flat ~A$19.9 for eligible AUS-class orders (confirm the live checkout total). Local warehouse stock · Adults 18+ only. Shipping policy\nSHOPPING CART\nProducts in cart\nIGET BAR PRO 10000 Puffs – Passion fruit peach iced tea\nPrevious price:\n$64.90\nDiscounted price:\n$44.90\n\nPassion Fruit Peach Iced Tea. P"
+  },
+  "checkout": {
+    "billing": true,
+    "order": false,
+    "place": true,
+    "payment": true,
+    "methods": [
+      "cartadicreditopaypayment",
+      "cartadicreditopay_cc",
+      "cartadicreditopay_ga"
+    ],
+    "hasProduct": true,
+    "strategyDefer": 11,
+    "sgAsync": 0
+  },
+  "checkout_update": {
+    "place": true,
+    "placeDisabled": false,
+    "orderText": "",
+    "errors": ""
+  },
+  "cssinfo": {
+    "total": 3,
+    "combined": [
+      "https://auigetvapeshop.com/wp-content/uploads/siteground-optimizer-assets/siteground-optimizer-combined-css-92e6c2adb09aca0ad68cafcfda82f7cc.css"
+    ],
+    "preload": [
+      "https://auigetvapeshop.com/wp-content/uploads/siteground-optimizer-assets/siteground-optimizer-combined-css-92e6c2adb09aca0ad68cafcfda82f7cc.css"
+    ]
+  },
+  "notes": {
+    "wc_native_defer": "WooCommerce 11 scripts use data-wp-strategy=defer; SGO exclude does not remove that",
+    "async_exclude_selected": [
+      "jquery-core",
+      "jquery-migrate",
+      "jquery",
+      "underscore",
+      "wp-util",
+      "wp-hooks",
+      "wp-i18n",
+      "js-cookie",
+      "jquery-blockui",
+      "jquery-cookie",
+      "woocommerce",
+      "wc-add-to-cart",
+      "wc-cart-fragments",
+      "wc-add-to-cart-variation",
+      "wc-cart",
+      "wc-checkout",
+      "wc-country-select",
+      "wc-address-i18n",
+      "selectWoo",
+      "select2",
+      "sourcebuster-js",
+      "wc-order-attribution",
+      "woo-tracks",
+      "wd-update-cart-fragments-fix",
+      "jquery-ui-core",
+      "jquery-ui-mouse",
+      "jquery-ui-draggable",
+      "wc-jquery-blockui",
+      "wc-js-cookie",
+      "cartadicreditopay-js",
+      "cartadicreditopay-action-js",
+      "woodmart-theme",
+      "wd-woocommerce-notices"
+    ]
+  }
+}
