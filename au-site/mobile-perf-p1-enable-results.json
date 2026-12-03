@@ -1,0 +1,127 @@
+{
+  "results": [
+    {
+      "key": "disable_emojis",
+      "already": true
+    },
+    {
+      "path": "optimize-html",
+      "key": "optimize_html",
+      "res": {
+        "status": 200,
+        "body": {
+          "status": 200,
+          "data": {
+            "optimize_html": 1
+          },
+          "message": "HTML Minification Enabled"
+        }
+      }
+    },
+    {
+      "path": "optimize-web-fonts",
+      "key": "optimize_web_fonts",
+      "res": {
+        "status": 200,
+        "body": {
+          "status": 200,
+          "data": {
+            "optimize_web_fonts": 1
+          },
+          "message": "Web Fonts Optimization Enabled"
+        }
+      }
+    },
+    {
+      "path": "enable-browser-caching",
+      "key": "enable_browser_caching",
+      "res": {
+        "status": 200,
+        "body": {
+          "status": 200,
+          "data": {
+            "enable_browser_caching": 1
+          },
+          "message": "Browser Caching Enabled"
+        }
+      }
+    },
+    {
+      "key": "optimize_css",
+      "already": true
+    },
+    {
+      "path": "combine-css",
+      "key": "combine_css",
+      "res": {
+        "status": 200,
+        "body": {
+          "status": 200,
+          "data": {
+            "combine_css": 1
+          },
+          "message": "CSS Combination Enabled"
+        }
+      }
+    },
+    {
+      "path": "preload-combined-css",
+      "key": "preload_combined_css",
+      "res": {
+        "status": 200,
+        "body": {
+          "status": 200,
+          "data": {
+            "preload_combined_css": 1,
+            "combine_css": 1
+          },
+          "message": "Preload Combined CSS Enabled"
+        }
+      }
+    },
+    {
+      "path": "optimize-javascript",
+      "key": "optimize_javascript",
+      "res": {
+        "status": 200,
+        "body": {
+          "status": 200,
+          "data": {
+            "optimize_javascript": 1
+          },
+          "message": "JavaScript Minification Enabled"
+        }
+      }
+    },
+    {
+      "path": "optimize-javascript-async",
+      "key": "optimize_javascript_async",
+      "res": {
+        "status": 200,
+        "body": {
+          "status": 200,
+          "data": {
+            "optimize_javascript_async": 1
+          },
+          "message": "Defer Render-blocking JS Enabled"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "disable_emojis": 1,
+    "optimize_html": 1,
+    "optimize_web_fonts": 1,
+    "enable_browser_caching": 1,
+    "optimize_css": 1,
+    "combine_css": 1,
+    "preload_combined_css": 1,
+    "optimize_javascript": 1,
+    "optimize_javascript_async": 1,
+    "async_javascript_exclude": [
+      "jquery-core",
+      "jquery-migrate",
+      "jquery"
+    ]
+  }
+}
