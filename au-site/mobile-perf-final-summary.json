@@ -1,0 +1,44 @@
+{
+  "home": {
+    "title": "AU IGET Vape Shop | Local Stock ONE · BAR PRO · SWIRL",
+    "nicotine": true,
+    "ttfb": 213,
+    "fcp": 548,
+    "lcp": {
+      "t": 548,
+      "url": "https://auigetvapeshop.com/wp-content/uploads/2026/08/au-hero-01-hd.webp",
+      "tag": "DIV",
+      "cls": "au-hero-slide is-active"
+    },
+    "cls": 0,
+    "hero": [
+      {
+        "active": true,
+        "dataBg": false,
+        "bg": "url(\"https://auigetvapeshop.com/wp-content/uploads/2026/08/au-hero-01-hd.webp\")"
+      },
+      {
+        "active": false,
+        "dataBg": true,
+        "bg": "none"
+      },
+      {
+        "active": false,
+        "dataBg": true,
+        "bg": "none"
+      }
+    ],
+    "auWd": false,
+    "dash": false
+  },
+  "home_kb": 1149.8,
+  "heroes": [],
+  "after": {
+    "title": "Alibarbar Disposables",
+    "heroesLoaded": [
+      true,
+      true,
+      true
+    ]
+  }
+}
