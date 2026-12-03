@@ -1,0 +1,153 @@
+{
+  "out": [
+    {
+      "page": "home",
+      "m": {
+        "ttfb": 210,
+        "fcp": 224,
+        "lcp": {
+          "t": 236,
+          "url": "https://captcha.mysitearea.com/robot-suspicion.svg",
+          "tag": "IMG",
+          "cls": "",
+          "loading": "",
+          "fp": ""
+        },
+        "cls": 0,
+        "clsEntries": [],
+        "gal": {
+          "ar": null,
+          "op": null,
+          "h": null,
+          "style": null
+        },
+        "summaryTop": null,
+        "productDisplay": null,
+        "main": null,
+        "add": false,
+        "title": "auigetvapeshop.com",
+        "heroData": []
+      },
+      "kb": 11.5,
+      "heroes": [],
+      "cache": null
+    },
+    {
+      "page": "prod_barpro",
+      "m": {
+        "ttfb": 708,
+        "fcp": 1008,
+        "lcp": {
+          "t": 1324,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/08/IGET-BAR-PRO-10000-passion-fruit-peach-iced-tea.webp",
+          "tag": "IMG",
+          "cls": "wp-post-image wp-post-image",
+          "loading": "eager",
+          "fp": "high"
+        },
+        "cls": 0,
+        "clsEntries": [],
+        "gal": {
+          "ar": "1 / 1",
+          "op": "1",
+          "h": 360,
+          "style": "opacity: 1;"
+        },
+        "summaryTop": 510,
+        "productDisplay": "block",
+        "main": {
+          "loading": "eager",
+          "fp": "high"
+        },
+        "add": true,
+        "title": "IGET BAR PRO 10000 Puffs – Passion fruit peach iced tea",
+        "heroData": []
+      },
+      "kb": 1272.7,
+      "heroes": [],
+      "cache": "MISS"
+    },
+    {
+      "page": "prod_one",
+      "m": {
+        "ttfb": 777,
+        "fcp": 1068,
+        "lcp": {
+          "t": 1372,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/08/IGET-ONE-12000-kiwi-pineapple-1200x1200.webp",
+          "tag": "IMG",
+          "cls": "wp-post-image wp-post-image",
+          "loading": "eager",
+          "fp": "high"
+        },
+        "cls": 0,
+        "clsEntries": [],
+        "gal": {
+          "ar": "1 / 1",
+          "op": "1",
+          "h": 360,
+          "style": "opacity: 1;"
+        },
+        "summaryTop": 510,
+        "productDisplay": "block",
+        "main": {
+          "loading": "eager",
+          "fp": "high"
+        },
+        "add": true,
+        "title": "IGET ONE 12,000 Puffs – kiwi pineapple",
+        "heroData": []
+      },
+      "kb": 1375.0,
+      "heroes": [],
+      "cache": "MISS"
+    },
+    {
+      "page": "cat_iget",
+      "m": {
+        "ttfb": 210,
+        "fcp": 504,
+        "lcp": {
+          "t": 780,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/07/au-page-title-fruit-splash.webp",
+          "tag": "DIV",
+          "cls": "wd-page-title page-title  page-title-default title-size-default title-design-cen",
+          "loading": "",
+          "fp": ""
+        },
+        "cls": 0.0022,
+        "clsEntries": [
+          {
+            "v": 0.0022,
+            "t": 1026,
+            "srcs": [
+              "SPAN.price",
+              "undefined.",
+              "DIV.au-cat-after-0901"
+            ]
+          }
+        ],
+        "gal": {
+          "ar": null,
+          "op": null,
+          "h": null,
+          "style": null
+        },
+        "summaryTop": null,
+        "productDisplay": "block",
+        "main": null,
+        "add": false,
+        "title": "IGET",
+        "heroData": []
+      },
+      "kb": 1244.7,
+      "heroes": [],
+      "cache": "HIT"
+    }
+  ],
+  "cart": {
+    "count": "1 item",
+    "notice": "",
+    "url": "https://auigetvapeshop.com/product/iget-bar-pro-10000-puffs-passion-fruit-peach-iced-tea/"
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "results": [
+    {
+      "page": "home",
+      "status": 200,
+      "cache": "HIT",
+      "m": {
+        "url": "https://auigetvapeshop.com/",
+        "title": "AU IGET Vape Shop | Local Stock ONE · BAR PRO · SWIRL",
+        "ttfb": 215,
+        "fcp": 744,
+        "lcp": {
+          "t": 744,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/08/au-hero-01-hd.webp",
+          "tag": "DIV",
+          "cls": "au-hero-slide is-active",
+          "loading": "",
+          "fp": ""
+        },
+        "cls": 0,
+        "clsEntries": [],
+        "hero": [
+          {
+            "cls": "au-hero-slide is-active",
+            "bg": "url(\"https://auigetvapeshop.com/wp-content/uploads/2026/08/au-hero-01-hd.webp\")",
+            "dataBg": null
+          },
+          {
+            "cls": "au-hero-slide",
+            "bg": "none",
+            "dataBg": "https://auigetvapeshop.com/wp-content/uploads/2026/08/au-hero-02-hd.webp"
+          },
+          {
+            "cls": "au-hero-slide",
+            "bg": "none",
+            "dataBg": "https://auigetvapeshop.com/wp-content/uploads/2026/08/au-hero-03-hd.webp"
+          }
+        ],
+        "mainImg": null,
+        "dash": false,
+        "sensors": [],
+        "auWd": false,
+        "themeCss": [
+          "https://auigetvapeshop.com/wp-content/uploads/2026/07/xts-theme_settings_default-1785463576.css?ver=8.2.7"
+        ],
+        "descImgs": [],
+        "galAspect": "",
+        "galH": 0,
+        "h1": "Shop Disposable Vape Flavours in Australia",
+        "hasAddBtn": false,
+        "phpError": false,
+        "overflowX": false,
+        "nicotine": true
+      },
+      "net": {
+        "reqs": 138,
+        "kb": 1068.4,
+        "heroes": [
+          [
+            163.3,
+            "eshop.com/wp-content/uploads/2026/08/au-hero-01-hd.webp"
+          ]
+        ],
+        "dash": 0,
+        "sensors": 0,
+        "auwd": 0
+      }
+    },
+    {
+      "page": "shop",
+      "status": 200,
+      "cache": "HIT",
+      "m": {
+        "url": "https://auigetvapeshop.com/product-category/all-products/",
+        "title": "Shop All Disposable Vapes Australia | AU IGET Local Stock",
+        "ttfb": 754,
+        "fcp": 1024,
+        "lcp": {
+          "t": 1272,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/07/au-page-title-fruit-splash.webp",
+          "tag": "DIV",
+          "cls": "wd-page-title page-title  page-title-default title-size-default title-design-cen",
+          "loading": "",
+          "fp": ""
+        },
+        "cls": 0,
+        "clsEntries": [],
+        "hero": [],
+        "mainImg": null,
+        "dash": false,
+        "sensors": [],
+        "auWd": false,
+        "themeCss": [
+          "https://auigetvapeshop.com/wp-content/uploads/2026/07/xts-theme_settings_default-1785463576.css?ver=8.2.7"
+        ],
+        "descImgs": [],
+        "galAspect": "",
+        "galH": 0,
+        "h1": "All products",
+        "hasAddBtn": false,
+        "phpError": false,
+        "overflowX": false,
+        "nicotine": true
+      },
+      "net": {
+        "reqs": 154,
+        "kb": 1539.6,
+        "heroes": [],
+        "dash": 0,
+        "sensors": 0,
+        "auwd": 0
+      }
+    },
+    {
+      "page": "cat_iget",
+      "status": 200,
+      "cache": "HIT",
+      "m": {
+        "url": "https://auigetvapeshop.com/product-category/iget/",
+        "title": "IGET Vapes Australia | BAR PRO & ONE Local Stock",
+        "ttfb": 209,
+        "fcp": 472,
+        "lcp": {
+          "t": 900,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/07/au-page-title-fruit-splash.webp",
+          "tag": "DIV",
+          "cls": "wd-page-title page-title  page-title-default title-size-default title-design-cen",
+          "loading": "",
+          "fp": ""
+        },
+        "cls": 0.2702,
+        "clsEntries": [
+          {
+            "v": 0.0484,
+            "t": 2935,
+            "srcs": [
+              "MAIN.wd-content-layout content-layout-wrapper",
+              "H1.entry-title title"
+            ]
+          },
+          {
+            "v": 0.1423,
+            "t": 3155,
+            "srcs": [
+              "MAIN.wd-content-layout content-layout-wrapper",
+              "DIV.container"
+            ]
+          },
+          {
+            "v": 0.0172,
+            "t": 3306,
+            "srcs": [
+              "H3.wd-entities-title",
+              "H3.wd-entities-title"
+            ]
+          },
+          {
+            "v": 0.0042,
+            "t": 3337,
+            "srcs": [
+              "undefined.",
+              "undefined."
+            ]
+          },
+          {
+            "v": 0.0448,
+            "t": 3357,
+            "srcs": [
+              "DIV.products wd-products wd-grid-g grid-colu",
+              "DIV.wd-product wd-with-labels wd-hover-quick"
+            ]
+          },
+          {
+            "v": 0.0012,
+            "t": 3371,
+            "srcs": [
+              "undefined.",
+              "DIV.wd-product-cats"
+            ]
+          },
+          {
+            "v": 0.0049,
+            "t": 3388,
+            "srcs": [
+              "DIV.wd-product-cats",
+              "DIV.au-cat-after-0901"
+            ]
+          },
+          {
+            "v": 0.0006,
+            "t": 3404,
+            "srcs": [
+              "DIV.au-cat-after-0901",
+              "undefined."
+            ]
+          }
+        ],
+        "hero": [],
+        "mainImg": null,
+        "dash": false,
+        "sensors": [],
+        "auWd": false,
+        "themeCss": [
+          "https://auigetvapeshop.com/wp-content/uploads/2026/07/xts-theme_settings_default-1785463576.css?ver=8.2.7"
+        ],
+        "descImgs": [],
+        "galAspect": "",
+        "galH": 0,
+        "h1": "IGET",
+        "hasAddBtn": false,
+        "phpError": false,
+        "overflowX": false,
+        "nicotine": true
+      },
+      "net": {
+        "reqs": 150,
+        "kb": 1243.0,
+        "heroes": [],
+        "dash": 0,
+        "sensors": 0,
+        "auwd": 0
+      }
+    },
+    {
+      "page": "prod_barpro",
+      "status": 200,
+      "cache": "HIT",
+      "m": {
+        "url": "https://auigetvapeshop.com/product/iget-bar-pro-10000-puffs-passion-fruit-peach-iced-tea/",
+        "title": "Passion Fruit Peach Iced Tea IGET Bar Pro | 10,000 Puffs",
+        "ttfb": 212,
+        "fcp": 704,
+        "lcp": {
+          "t": 892,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/08/IGET-BAR-PRO-10000-passion-fruit-peach-iced-tea.webp",
+          "tag": "IMG",
+          "cls": "wp-post-image wp-post-image",
+          "loading": "eager",
+          "fp": "high"
+        },
+        "cls": 0.7827,
+        "clsEntries": [
+          {
+            "v": 0.7824,
+            "t": 1315,
+            "srcs": [
+              "FIGURE.woocommerce-product-gallery__wrapper wd-",
+              "DIV.summary entry-summary text-left wd-grid-"
+            ]
+          },
+          {
+            "v": 0.0003,
+            "t": 1369,
+            "srcs": [
+              "undefined."
+            ]
+          }
+        ],
+        "hero": [],
+        "mainImg": {
+          "loading": "eager",
+          "fp": "high",
+          "src": "peshop.com/wp-content/uploads/2026/08/IGET-BAR-PRO-10000-passion-fruit-peach-iced-tea.webp"
+        },
+        "dash": false,
+        "sensors": [],
+        "auWd": false,
+        "themeCss": [
+          "https://auigetvapeshop.com/wp-content/uploads/2026/07/xts-theme_settings_default-1785463576.css?ver=8.2.7"
+        ],
+        "descImgs": [
+          {
+            "loading": null,
+            "src": "8/IGET-BAR-PRO-10000-Passion-fruit-peach-iced-tea-desc-dist-scene.webp"
+          },
+          {
+            "loading": null,
+            "src": "GET-BAR-PRO-10000-Passion-fruit-peach-iced-tea-desc-dist-metaphor.webp"
+          },
+          {
+            "loading": null,
+            "src": "T-BAR-PRO-10000-Passion-fruit-peach-iced-tea-desc-dist-atmosphere.webp"
+          }
+        ],
+        "galAspect": "1 / 1",
+        "galH": 370,
+        "h1": "IGET BAR PRO 10000 Puffs – Passion fruit peach iced tea",
+        "hasAddBtn": true,
+        "phpError": false,
+        "overflowX": false,
+        "nicotine": true
+      },
+      "net": {
+        "reqs": 143,
+        "kb": 980.1,
+        "heroes": [],
+        "dash": 0,
+        "sensors": 0,
+        "auwd": 0
+      }
+    },
+    {
+      "page": "prod_one",
+      "status": 200,
+      "cache": "HIT",
+      "m": {
+        "url": "https://auigetvapeshop.com/product/iget-one-12000-puffs-kiwi-pineapple/",
+        "title": "Kiwi Pineapple IGET One | 12,000 Puffs",
+        "ttfb": 211,
+        "fcp": 508,
+        "lcp": {
+          "t": 508,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/08/IGET-ONE-12000-kiwi-pineapple-1200x1200.webp",
+          "tag": "IMG",
+          "cls": "wp-post-image wp-post-image",
+          "loading": "eager",
+          "fp": "high"
+        },
+        "cls": 0,
+        "clsEntries": [],
+        "hero": [],
+        "mainImg": {
+          "loading": "eager",
+          "fp": "high",
+          "src": "auigetvapeshop.com/wp-content/uploads/2026/08/IGET-ONE-12000-kiwi-pineapple-1200x1200.webp"
+        },
+        "dash": false,
+        "sensors": [],
+        "auWd": false,
+        "themeCss": [
+          "https://auigetvapeshop.com/wp-content/uploads/2026/07/xts-theme_settings_default-1785463576.css?ver=8.2.7"
+        ],
+        "descImgs": [
+          {
+            "loading": null,
+            "src": "ent/uploads/2026/08/IGET-ONE-12000-kiwi-pineapple-desc-dist-scene.webp"
+          },
+          {
+            "loading": null,
+            "src": "/uploads/2026/08/IGET-ONE-12000-kiwi-pineapple-desc-dist-metaphor.webp"
+          },
+          {
+            "loading": null,
+            "src": "ploads/2026/08/IGET-ONE-12000-kiwi-pineapple-desc-dist-atmosphere.webp"
+          }
+        ],
+        "galAspect": "1 / 1",
+        "galH": 370,
+        "h1": "IGET ONE 12,000 Puffs – kiwi pineapple",
+        "hasAddBtn": true,
+        "phpError": false,
+        "overflowX": false,
+        "nicotine": true
+      },
+      "net": {
+        "reqs": 144,
+        "kb": 1209.7,
+        "heroes": [],
+        "dash": 0,
+        "sensors": 0,
+        "auwd": 0
+      }
+    },
+    {
+      "page": "4g_home",
+      "m": {
+        "ttfb": 416,
+        "fcp": 2112,
+        "lcp": {
+          "t": 5980,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/08/au-hero-01-hd.webp",
+          "tag": "DIV",
+          "cls": "au-hero-slide is-active",
+          "loading": "",
+          "fp": ""
+        },
+        "cls": 0.0005,
+        "main": null
+      },
+      "kb": 1069.8,
+      "heroes": [
+        [
+          163.3,
+          ".com/wp-content/uploads/2026/08/au-hero-01-hd.webp"
+        ]
+      ]
+    },
+    {
+      "page": "4g_prod_barpro",
+      "m": {
+        "ttfb": 415,
+        "fcp": 2072,
+        "lcp": {
+          "t": 2980,
+          "url": "https://auigetvapeshop.com/wp-content/uploads/2026/08/IGET-BAR-PRO-10000-passion-fruit-peach-iced-tea.webp",
+          "tag": "IMG",
+          "cls": "wp-post-image wp-post-image",
+          "loading": "eager",
+          "fp": "high"
+        },
+        "cls": 0.7769,
+        "main": {
+          "loading": "eager",
+          "fp": "high"
+        }
+      },
+      "kb": 981.5,
+      "heroes": []
+    }
+  ],
+  "ux": {
+    "title": "IGET BAR PRO 10000 Puffs – Passion fruit peach iced tea",
+    "price": "$64.90 Original price was: $64.90.$44.90Current price is: $44.90.",
+    "btn": "ADD TO CART",
+    "qty": true,
+    "mainLoading": "eager",
+    "mainFp": "high",
+    "galAR": "1 / 1"
+  },
+  "hero_before": {
+    "activeTitle": "IGET BAR PRO Flavours",
+    "dataBgs": [
+      false,
+      true,
+      true
+    ],
+    "bgsOn": [
+      true,
+      false,
+      false
+    ]
+  },
+  "hero_after": {
+    "activeTitle": "Alibarbar Disposables",
+    "bgsOn": [
+      true,
+      true,
+      true
+    ]
+  }
+}
